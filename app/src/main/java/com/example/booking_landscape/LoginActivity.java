@@ -12,12 +12,11 @@ public class LoginActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
 
+        // Open face recognition screen after clicking login
         Button btnLogin = findViewById(R.id.btnLogin);
-        btnLogin.setOnClickListener(v -> jumpToPage(FaceRecognitionActivity.class));
-    }
-
-    private void jumpToPage(Class<?> targetActivity) {
-        Intent intent = new Intent(this, targetActivity);
-        startActivity(intent);
+        btnLogin.setOnClickListener(v -> {
+            Intent intent = new Intent(this, FaceRecognitionActivity.class);
+            startActivity(intent);
+        });
     }
 }

@@ -12,8 +12,9 @@ public class RequestActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_request);
 
+// Set up bottom navigation bar
         BottomNavHelper.setup(this);
-
+// Set up approve and reject buttons for each request
         bindActionButton(R.id.btnApprove1, "Ada", "Approved");
         bindActionButton(R.id.btnReject1, "Ada", "Rejected");
 

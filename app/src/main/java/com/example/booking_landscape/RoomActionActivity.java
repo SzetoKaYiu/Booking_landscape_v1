@@ -14,9 +14,9 @@ public class RoomActionActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_room_action);
-
+// Set up bottom navigation bar
         BottomNavHelper.setup(this);
-
+// Get room info passed from ManagerHomeActivity
         roomName = getIntent().getStringExtra("room_name");
         roomStatus = getIntent().getStringExtra("room_status");
 
