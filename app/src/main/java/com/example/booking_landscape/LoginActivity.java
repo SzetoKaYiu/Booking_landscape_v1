@@ -13,9 +13,11 @@ public class LoginActivity extends AppCompatActivity {
         setContentView(R.layout.activity_login);
 
         Button btnLogin = findViewById(R.id.btnLogin);
-        btnLogin.setOnClickListener(v -> {
-            Intent intent = new Intent(LoginActivity.this, ManagerHomeActivity.class);
-            startActivity(intent);
-        });
+        btnLogin.setOnClickListener(v -> jumpToPage(ManagerHomeActivity.class));
+    }
+
+    private void jumpToPage(Class<?> targetActivity) {
+        Intent intent = new Intent(this, targetActivity);
+        startActivity(intent);
     }
 }
