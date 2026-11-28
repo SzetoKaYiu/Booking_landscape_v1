@@ -34,6 +34,16 @@
             android:theme="@style/Theme.Booking_landscape"
             android:windowSoftInputMode="adjustResize" />
 
+        <activity
+            android:name=".BookingListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Booking_landscape" />
+
+        <activity
+            android:name=".RequestActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Booking_landscape" />
+
     </application>
 
 </manifest>
