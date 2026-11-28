@@ -49,6 +49,16 @@
             android:exported="false"
             android:theme="@style/Theme.Booking_landscape" />
 
+        <activity
+            android:name=".FaceRecognitionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Booking_landscape" />
+
+        <activity
+            android:name=".BookDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Booking_landscape" />
+
     </application>
 
 </manifest>

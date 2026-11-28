@@ -13,7 +13,7 @@ public class LoginActivity extends AppCompatActivity {
         setContentView(R.layout.activity_login);
 
         Button btnLogin = findViewById(R.id.btnLogin);
-        btnLogin.setOnClickListener(v -> jumpToPage(ManagerHomeActivity.class));
+        btnLogin.setOnClickListener(v -> jumpToPage(FaceRecognitionActivity.class));
     }
 
     private void jumpToPage(Class<?> targetActivity) {
