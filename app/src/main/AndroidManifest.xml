@@ -44,6 +44,11 @@
             android:exported="false"
             android:theme="@style/Theme.Booking_landscape" />
 
+        <activity
+            android:name=".RoomActionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Booking_landscape" />
+
     </application>
 
 </manifest>
